@@ -1,0 +1,1514 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height:8000px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+position: static;
+    z-index: 10;
+    
+}
+
+
+.header{
+    height: 50px;
+    width: 1350px;
+     background-color: rgb(229, 230, 233);
+    position: fixed;
+    top: 0px;
+    left: 0px;
+z-index: 30;
+    top: 0px;
+
+    
+
+}
+.inp{
+    height: 25px;
+    width: 250px;
+    border-radius:10px;
+float: right;
+margin-top: -30px;
+margin-right: 80px;
+}
+.div-ul{
+    width: 1150px;
+    height:50 ;
+       background-color: rgb(229, 230, 233);
+
+
+
+    position: relative;
+    margin-left: 200px;
+    z-index: 5;
+}
+
+.divinp{
+     height: 30px;
+    width: 400px;
+    background-color: rgb(229, 230, 233);
+position: absolute;
+    margin-left:50px;
+    float: left;
+    z-index: 10;
+    margin-top: 5PX;
+    
+    
+
+}
+
+   
+.div-icon{
+    height: 30px;
+    width: 60px; 
+     background-color: rgb(229, 230, 233);
+    
+    margin-top: 9px;
+    margin-left: 10px;
+
+}
+.fa-home {
+    font-size: 30px;
+    text-align: center;
+     color: rgb(99, 94, 116);;
+    
+}
+.sarsh{
+    height: 15px;
+    width: 30px; 
+    background-color: rgb(252, 253, 253);
+    position: absolute;
+    margin-left: 90px;
+    margin-top: -25px;
+    color: rgb(51, 51, 49);
+}
+
+
+
+.list   li{
+    display: inline;
+    
+    margin-right: 20px;
+    
+    color: rgb(33, 33, 202);
+float: inline-start;
+   
+}
+
+.list{
+    margin-left: 530px;
+    
+    float:left;
+    
+    padding-bottom:50px;
+    
+    margin-top: 17px;
+    
+    color: rgb(5, 197, 91);
+    position: absolute;
+    
+     
+
+}
+.list  li a{
+    color: rgb(28, 53, 7);
+ text-decoration: none;
+ font-size:16px;
+ 
+}
+
+.divdrop{
+    width: 120px;
+    height: 110px;
+    background-color: rgb(252, 250, 252);
+    color: rgb(248, 9, 9);
+    z-index: 2;
+    margin-top: 10px;
+    .
+    margin-left: 380px;
+    visibility: hidden;
+    position: absolute;
+    border-radius: 7px;
+    border: 1px solid rgb(101, 101, 104);
+    
+}
+.p-drop{
+    line-height: 30px;
+    color: rgb(91, 91, 97);
+    font-size: 13px;
+    margin-left: 8px;
+    
+}
+.un1{
+      width:70px;
+    height: 3px;
+     background-color: rgb(164, 172, 170);
+    position: relative;
+    text-align: center;
+    margin-left: 5px;
+}
+
+.un1::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: blue;
+    opacity: 0;
+}
+.un1:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 1s;
+}
+
+
+.lidrop{
+    position: relative;
+    width: 50px;
+    height: 70px;
+}
+.lidrop:hover    .divdrop{
+    visibility: visible;
+}
+
+.un{
+     width: 45px;
+    height: 3px;
+     background-color: rgb(229, 230, 233);
+    position: relative;
+    text-align: center;
+}
+.un::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: blue;
+    opacity: 0;
+}
+.un:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 1s;
+}
+
+/* ..............................................الهيدر............ */
+
+.hom-parent{
+    width:  100%;
+    height: 100vh;
+
+    
+background-image:url(../imges/IMG-20250705-WA0117.jpg);
+background-size: cover;
+background-position: center;
+
+}
+.overlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(186, 240, 203, 0.1)
+    
+
+}
+.content{
+    width: 50%;
+height: 100px;
+position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    margin-top: 50px;
+    
+}
+.hom-title1{
+    color: rgb(255, 255, 255);
+    font-size:40px;
+
+}
+
+.hom-p1{
+    color: rgb(250, 233, 233);  
+     margin:5px 0px;
+     letter-spacing: 1px;
+     font-size: 18px;
+
+}
+.hom-btn{
+    width: 145px;
+    padding: 10px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: rgb(232, 239, 245);
+position: relative;
+}
+.hom-btn2{
+    background-color: rgb(99, 99, 102);
+    color: antiquewhite;
+    margin-left: 10px;
+    font-size: 17px;
+position: relative;
+
+}
+
+.hom-btn1{
+    
+    font-size: 17px;
+}
+.hom-btn:hover{
+opacity: 0.9;
+}
+/* .................................................................. */
+
+
+.parent1{
+    width:  100%;
+    height: 100vh;
+background-color: rgb(29, 243, 10);px
+}
+.we-und{
+    text-align: center;
+    padding: 40px;
+}
+
+.we-container{
+    width:90% ;
+margin: auto;
+
+
+}
+
+.we-parent{
+     width:  100%;
+    height: 500px;
+background-color: rgb(253, 253, 252);
+z-index: 12px;
+}
+.un-we{
+     width: 80px;
+    height: 3px;
+    background-color: rgb(94, 83, 250);
+    position: absolute;
+    margin-top: 40px;
+    margin-left: 480px;
+}
+
+.i1{
+    font-size: 25px;
+    color: rgb(50, 173, 230);
+}
+ .fa-cogs{
+    color: rgb(122, 122, 248);
+    font-size: 20px;
+}
+.fa-magic{
+     color: rgb(122, 122, 248);
+    font-size: 20px;
+}
+.fa-mobile-alt{
+     color: rgb(122, 122, 248);
+    font-size: 20px;
+}
+
+.we-item{
+
+background-color: rgb(255, 254, 254);
+width: 30%;
+border: 1px solid rgb(20, 17, 236);
+border-radius: 5%;
+border-top: 0px;
+border-bottom: 0px;
+text-align: center;
+height: 200px;
+float: left;
+margin-top: 40px;
+margin-left: 30px;
+position: relative;
+
+}
+.item{
+   background-color: rgb(250, 252, 250);
+
+width: 30%;
+border: 1px solid rgb(106, 82, 238);
+border-radius: 5%;
+border-top: 0px;
+border-bottom: 0px;
+text-align: center;
+height: 200px;
+float: left;
+margin-top: 3px; 
+}
+.item2{
+
+}
+.we-per{
+    color: rgb(59, 58, 58);
+}
+
+.we-read{
+    color: rgb(122, 122, 248);
+    font-size: 14px;
+}
+.we-fully{
+    font-size: 17px;
+}
+.we-item:hover .we-fully{
+    color: rgb(127, 111, 250);
+}
+
+.we-item::after {
+    position:absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(118, 162, 243);
+    opacity:0;
+    
+}
+
+.we-item:hover::after  {
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition:1s;
+    border-radius: 14px;
+}
+.we-icon{
+    margin-top: 20px;
+}
+/* .............................................................sec3............ */
+.parent2{
+    width:  100%;
+    height: 100vh;
+background-color: rgb(250, 253, 253);
+
+}
+.wor-container{
+    width:90% ;
+margin: auto;
+
+
+}.un-wor{
+     width: 100px;
+    height: 3px;
+    background-color: rgb(71, 56, 199);
+    position: absolute;
+    margin-top: 50px;
+    margin-left: 26px;
+    
+    
+}
+.wor-und{
+    margin-left: 445PX;
+}
+
+.wor-parent{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(253, 255, 255);
+    margin-left: 80PX;
+    margin-top: ;
+}
+
+.div-firft{
+    width: 100%;
+    height: 200px;
+   background-color: rgb(253, 255, 255);
+    margin-top: 30px;
+    
+    
+}
+.div-firft2{
+    width: 100%;
+    height: 200px;
+    background-color: rgb(252, 253, 253);
+    margin-top: -20px;
+    }
+.gat{
+width: 25%;
+    height: 180px;
+    
+    background-image: url(../imges/تنزيل\ \(1\).jfif);
+    
+    text-align: center;
+ float: left;
+ position: relative;
+margin-left: 20px;
+padding: 20px;
+
+}
+
+
+.wor-gategory{
+    width: 200px;
+    height: 120px;
+    color: rgb(47, 0, 255);
+    margin: auto;
+    visibility: hidden;
+    border: 0px solid rgb(255, 220, 242);
+
+
+}
+.gat:hover  .wor-gategory{
+    visibility: visible;
+}
+.gat1{
+     background-image: url(../imges/IMG-20250710-WA0151.jpg);
+     background-size: cover;
+     background-position: center;
+
+}
+.gat2{
+    margin:0px 3%;
+    background-image: url(../imges/IMG-20250714-WA0055.jpg);
+    margin-left: 50px;
+     background-size: cover;
+     background-position: center;
+     
+
+    
+}
+.gat3{
+     background-image: url(../imges/IMG-20250714-WA0057.jpg);
+      background-size: cover;
+     background-position: center;
+} 
+.gat4{
+     background-image: url(../imges/IMG-20250714-WA0060.jpg);
+      background-size: cover;
+     background-position: center;
+}
+.gat5{
+     margin:0px 3%;
+    background-image: url(../imges/IMG-20250714-WA0059.jpg);
+    margin-left: 50px;
+     background-size: cover;
+     background-position: center;
+}
+
+.gat6{
+     background-image: url(../imges/IMG-20250714-WA0055.jpg);
+      background-size: cover;
+     background-position: center;
+}
+.wor-iconh{
+    width:35px ;
+    height: 30px;
+    background-color: rgb(247, 249, 250);
+    float: left;
+    margin-left: 90px;
+    padding: 6px 2px;
+ color: rgb(47, 0, 255);
+ border-radius: 5px;
+ font-size: 20px;
+ margin-left: 62px;
+}
+
+.wor-iconga{
+     width:35px ;
+    height: 30px;
+    background-color: rgb(252, 253, 253);
+    float: left;
+    margin-left: 5px;
+    padding: 6px 2px;
+ color: rgb(43, 9, 231);
+ border-radius: 5px;
+ font-size: 20px;
+}
+.wor-p{
+    color: rgb(9, 0, 141);
+}
+
+/* ............................................................... */
+.parent3{
+     width:  100%;
+    height: 500px;
+background-color: rgb(255, 254, 255);
+}
+
+.wht-container{
+    width:100% ;
+margin: auto;
+
+}
+.un-wht{
+     width: 100px;
+    height: 3px;
+    background-color: rgb(23, 20, 231);
+    position: absolute;
+    margin-top: 35px;
+    margin-left: 680px;
+}
+.What{
+    margin-left: -100px;
+}
+
+.wht-und{
+    text-align: center;
+}
+.wht-parent{
+    width: 100%;
+    height:650px;
+     background-color: rgb(255, 255, 255);
+     margin-left: 60PX;
+    
+    
+     
+}
+
+.wht-gat{
+     width: 21%;
+    height: 200px;
+    border: 2px solid rgb(153, 143, 243);
+ float: left;
+ border-radius: 5%;
+ margin-left: 200px;
+ background-color: rgb(255, 255, 255); position: relative;
+margin: auto;
+margin-left: 100px;
+}
+.div-firft{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+
+    
+     
+
+
+}
+
+.wht-gat::after {
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(147, 147, 247);
+    opacity: 0;
+}
+
+.wht-gat:hover::after {
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    transition: 1s;
+}
+.gat22{
+    margin:0px 9%;
+    margin-left: 30px;
+}
+
+
+
+
+.wht-icon{
+    width: 20px;
+    height: 10px;
+    color: rgb(73, 73, 245);
+    position: absolute;
+    margin-top: -150px;
+    padding: 3px;
+    font-size: 20px;
+}
+.wht-offer{
+    width: 90%;
+    height: 149px;
+    background-color: rgb(255, 254, 255);
+    margin-top: 30px;
+    margin-left: 28px;
+    border-radius: 10px;
+    
+}
+.wht-h2{
+    font-size: 20px;
+}
+.wht-p{
+    color: rgb(153, 146, 146);
+    font-size: 15PX;
+}
+
+.wht-gat:hover .wht-h21{
+    color: rgb(43, 7, 248);
+}
+.wht-gat:hover .wht-p{
+    color: rgb(0, 0, 0);
+    
+}
+
+/* ............................................................................ */
+.parent4{
+     width:  100%;
+    height: 100vh;
+background-color: rgb(255, 253, 255);
+
+}
+.why-container{
+    width: 100%;
+   margin: auto; 
+   height: 6
+   background-
+}
+.why-parent{
+    width: 100%;
+    height: 500px;
+   background-color: rgb(253, 253, 252);
+}
+.un-choose{
+     width: 55px;
+    height: 3px;
+    background-color: rgb(145, 110, 240);
+    position: absolute;
+    margin-top: 47px;
+    margin-left: 10px;
+    
+}
+.choose-und{
+    font-size: 30px;
+    
+}
+
+
+.h2-choose{
+    padding:2px;
+}
+
+.choose{
+    width: 500px;
+    height: 250px;
+    background-color: rgb(253, 253, 253);
+position: absolute;
+margin-top: 100PX;
+margin-left: 100px;
+
+  
+    
+}
+.why-span{
+    color: rgb(8, 8, 8);
+    font-size: 15;
+    font-style: italic;
+    font-weight: bold;
+    padding: 5px;
+}
+
+.choose1{
+    width: 450px;
+    height: 40px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(43, 40, 43);
+    margin-top: 20px;
+    font-size: 20px;
+    
+}
+.choos-icon{
+    width:10px ;
+    height: 10px;
+    background-color: rgb(250, 252, 251);
+    position: absolute;
+    margin-top: -30px;
+    font-size: 11px;
+    margin-top: -24px;
+    padding: 2PX;
+}
+
+
+.letar{
+    padding: 10px;
+    font-size: 15px;
+
+}
+.choose-pic{
+     width: 400px;
+    height: 300px;
+    background-color: rgb(250, 249, 249);
+position: relative;
+    margin-left: 700px;
+    margin-top: 20px;
+    background-image: url(../imges/IMG-20250705-WA0120.jpg);
+background-size: cover;
+background-position: center;
+    margin-top: 120px;
+    
+}
+.choose-undpic{
+    width: 200px;
+    height: 50px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    margin-left: 845px;
+    margin-top: 10px;
+    
+}
+.cercl1{
+    width: 21px;
+    height: 21px;
+    background-color: rgb(150, 135, 153);
+ float: left;
+ margin-left: 10px;
+ border-radius: 50%;
+ 
+}
+.cercl2{
+    width: 21px;
+    height: 21px;
+    background-color: rgb(56, 52, 52);
+ float: left;
+ margin-left: 10px;
+ float: left;
+ border-radius: 50%;
+}
+.fa-check{
+    color: rgb(116, 116, 240);
+}
+
+.frest1{
+    font-size: 20px;
+    color: rgb(100, 99, 105);
+}
+.frest2{
+    background-color: rgb(201, 153, 247);
+}
+
+
+
+
+
+/* ........................................................... */
+.parent5{
+     width:  100%;
+    height: 400px;
+
+    background-image: url(../imges/IMG-20250710-WA0151.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    
+}
+
+
+    
+    
+.pep1{
+    margin-top: 100px;
+    margin-left: 200px;
+    float: left;
+    color: rgb(10, 10, 34);
+}
+
+
+
+.div-pep{
+margin-left: -1px;
+}
+.div-phappy{
+    margin-left: -35px;
+}
+.aicon{
+    font-size: 25px;
+    color: rgb(113, 104, 216);
+}
+
+
+/* .................................................................. */
+.parent6{
+     width:  100%;
+    height: 100vh;
+background-color: rgb(252, 253, 253);
+
+}
+.pri-container{
+    width: 80%;
+   margin: auto; 
+   height: 600px;
+   background-color: rgb(252, 253, 253);
+}
+.pir-titel{
+    margin-left: 450px;
+}
+.un-titel{
+    width: 70px;
+    margin-left: 480px;
+    margin-top: 5px;
+    padding: 1px;
+    background-color: rgb(10, 14, 223);
+}
+
+.divp{
+    width: 200px;
+    height: 30px;
+    background-color: rgb(84, 106, 233);
+    margin-top: 30px;
+    position: relative;
+    margin: auto;
+
+    
+}
+
+    .parent1{
+    width: 90%;
+    height: 453px;
+ background-color: rgb(252, 253, 253);
+    position: relative;
+    
+    margin-left: 50px;
+    
+}
+       /* .............................................1 */
+.div1-parent{
+    width: 28%;
+    height: 75%;
+ background-color: rgb(199, 199, 49);
+    
+   border: 1px solid rgb(151, 131, 240);
+   border-radius: 5%;
+   border-top: 0px;
+   border-bottom: 0px;
+    float: left;
+    margin-top: 30px;
+    margin-left: 33px;
+    
+    }
+    .hr1{
+      width: 60px;
+    margin-left: 90px;
+    margin-top: 5px;
+    padding: 0.6px;
+    background-color: rgb(224, 211, 28);
+}
+
+
+.up{
+    text-align: center;
+    font-size: 23px;
+    font-weight: bold;
+    color: rgb(31, 31, 32);
+
+}
+.div1-parent:hover  .up {
+    color:rgb(68, 49, 121);
+}
+.div-pricing{
+    margin-left: -0px;
+background-color: rgb(255, 255, 255);
+border-radius: 5%;
+width: 245px;
+    
+} 
+.cope1{
+background-color: rgb(255, 255, 255);
+width:100% ;
+height: 340px;
+border-radius:5%;
+position: relative;
+
+
+}
+
+.cope1::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(175, 161, 253);
+    opacity: 0;
+    transition: 1s;
+}
+.cope1:hover::after {
+width: 100%;
+height: 100%;
+opacity: 0.6;
+border-radius: 15px;
+}
+
+    .divm{
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        margin-left: 70px;
+        background-color: rgb(251, 252, 253);
+padding: 10px;
+        border: 2px solid rgb(152, 152, 218);
+    
+    }
+    .sal{
+        text-align: center;
+        font-size: 20px;
+        font-weight: bold;
+        margin-top: -10px;
+        color: rgb(37, 37, 39);
+    }
+
+    .h21{
+    text-align: center;
+    font-size: 14px;
+    color: rgb(67, 67, 77);
+    }
+    .bu1{
+        width: 200px;
+        height: 40px;
+        background-color: rgb(230, 233, 236);
+        margin-left: 30px;
+        margin-top: 18px;
+        border-radius: 10px; 
+        position: absolute;
+        z-index: 1;
+    }
+    .cope1:hover  .bu1{
+        background-color: rgb(253, 253, 251);
+    
+    }
+    
+
+    .p1{
+        text-align: center;
+        font-weight:bold;
+    }
+    .p2{
+        text-align: center;
+        font-weight: bold;
+    }
+    .p3{
+        text-align: center;
+        font-weight: bold;
+    }
+    /* ............................................................. */
+    .div2-parent{
+        width: 30%;
+        height: 70%;
+          background-color: rgb(235, 240, 240);
+        
+        border: 1px solid rgb(154, 123, 238);
+        margin-top: 60px;
+        float: left;
+        margin-left: 20px;
+    }
+    
+    
+    .div3-parent{
+        width: 30%;
+        height: 70%;
+          background-color: rgb(222, 228, 228);
+        
+        border: 1px solid rgb(154, 123, 238);
+        margin-top: 60px;
+        float: left;
+        margin-left: 20px;
+    }
+    /* .................................................................. */
+    .parent7{
+    width:  100%;
+    height: 500px;
+background-color: rgb(240, 191, 247);
+    background-image: url(../imges/IMG-20250714-WA0058.jpg);
+background-attachment: fixed;
+background-size: cover;
+background-position: center;
+
+
+ }
+    .nor-parent{
+        width: 80%;
+        height: 200px;
+        
+    
+        
+        margin-left: 100px;
+ 
+
+    
+ }
+ .min-nor1{
+    width: 400px;
+    height: 200px;
+    
+    margin-left: 200px;
+    position: absolute;
+    margin-top: 100px;
+    border: 0px solid rgb(31, 4, 104);
+    
+
+
+ }
+ .min-nor2{
+    width: 400px;
+    height: 200px;
+    
+    float: left;
+    margin-left: 700px;
+    margin-top: -100px;
+    border: 0px solid rgb(154, 123, 238);
+
+
+ }
+ 
+ .icon-nor1{
+    width: 70px;
+    height: 70px;
+    background-color: aliceblue;
+    border-radius:50% ;
+    
+    background-image: url(../imges/IMG-20250709-WA0105.jpg);
+background-size: cover;
+background-position: center;
+ }
+ .icon-nor2{
+    width: 70px;
+    height: 70px;
+    background-color: aliceblue;
+    border-radius:50% ;
+    
+    background-image: url(../imges/IMG-20250709-WA0106.jpg);
+background-size: cover;
+background-position: center;
+ }
+ .tit-nor{
+    width: 200px;
+    height: 100px;
+    
+    margin-left:90px ;
+    margin-top:-100px;
+     
+background-attachment: fixed;
+
+color:rgba(33, 4, 253, 0.315);
+
+    
+ }
+ .Marcteting{
+    font-size: 16px;
+    color: rgb(75, 1, 1);
+ }
+ .ahmed{
+    font-size: 20px;
+    color: rgb(27, 0, 0);
+ }
+ .Khaled{
+    font-size: 20px;
+    color: rgb(27, 0, 0);
+ }
+.Designer{
+    font-size: 16px;
+   color: rgb(75, 1, 1);
+}
+
+.prg-nor{
+    width: 400px;
+height: 40px;
+color: rgb(10, 0, 0);
+margin-left: 20px;
+margin-top: -30px;
+
+}
+/* .................................................................... */
+.parent8{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(255, 255, 255);
+}
+.tem-container{
+    width: 80%;
+    margin: auto;
+    height: 400px;
+   background-color: rgb(255, 255, 255);
+}
+.tem-und{
+    text-align: center;
+}
+.un-tem{
+    width: 60px;
+    margin-left: 650px;
+    margin-top:15px;
+    padding: 1px;
+    background-color: rgb(52, 18, 245);
+    text-align: center;
+}
+.tem-parent{
+    
+    background-color: rgb(221, 236, 153);
+    border-radius: 5PX;
+}
+.tem-itm{
+    float:left;
+    background-color: rgb(255, 255, 255);
+    width: 30%;
+    padding: 18px  14px;
+    text-align: center;
+    border-radius: 5PX;
+    position: relative;
+    
+}
+.tem-itm::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(122, 122, 248);
+    opacity: 0;
+    transition: 1s;
+    border-radius: 5PX;
+}
+.tem-itm:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.6;
+}
+
+.item2{
+    margin: 0px  5%;
+    height: 285px;
+    border: none;
+}
+.tem-img{
+    background-color: rgb(46, 176, 236);
+    width: 90%;
+    margin: auto;
+    position: relative;
+    
+}
+.tem-img  img{
+width: 100%;
+}
+.tem-icon{
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    
+    background-color: rgba(245, 134, 134, 0.7);
+    visibility: hidden;
+    opacity: 0;
+    transition:  2s;
+
+}
+.tem-itm:hover   .tem-icon  {
+    visibility: visible;
+    opacity: 0.7;
+}
+.tem-icon  a{
+    
+display: block;
+width: 30px;
+height: 30px;  
+background-color: rgb(157, 157, 214);
+color: aliceblue;
+margin-left: auto;
+}
+.tem-icon  a  i{
+    line-height: 30px;
+}
+.tem-inf-titel{
+    padding: 10px  0px;
+    text-transform: capitalize;
+    color: rgb(5, 5, 5);
+}
+.tem-inf-p{
+    text-transform: capitalize;
+    color: rgb(104, 103, 105);
+}
+.tem-itm:hover .tem-inf-titel{
+    color: blue;
+}
+
+.tem-itm:hover .tem-inf-p{
+    color: rgb(57, 2, 255);
+}
+.fa-instagram{
+    color: blue;
+}
+
+/* ................................................................................. */
+.parent9{
+        width: 100%;
+    height: 510px;
+background-color: rgb(255, 255, 255);
+}
+.new-container{
+     width: 100%;
+   margin: auto; 
+   height:
+   background-color: rgb(84, 84, 255);
+   
+   
+}
+
+.new-parent{
+      width:  100%;
+    height: 500px;
+background-color: rgb(255, 255, 255);
+border-radius: 5px;
+
+}
+.new-und{
+    text-align: center;
+}
+.un-new{
+    width: 60px;
+    height: 3px;
+    background-color: rgb(145, 110, 240);
+    margin-left: 650px;
+}
+
+.new-img{
+    margin-left: 50px;
+margin-top: 15px;
+    background-color: rgb(255, 30, 0);
+    position: absolute;
+    z-index: 1;
+    border-radius: 5px;
+    
+    
+
+}
+.new-itm{
+    float:left;
+    background-color: rgb(255, 255, 255);
+    width: 28%;
+    padding: 10px  16px;
+    text-align: center;
+    margin-left: 55PX;
+    position: relative;
+    margin-top: 25px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    height: 400px;
+
+
+}
+
+.tem-img{
+    border-radius: 7px;
+}
+.new-itm::after{
+position: absolute;
+content: "";
+width: 100%;
+height: 0;
+top: 0;
+left: 0;
+background-color: rgb(107, 107, 247);
+opacity: 0;
+transition: 1S;
+border-radius: 7px;
+}
+.new-itm:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.6;
+    border-radius: 5px;
+}
+.icon-par{
+    width: 90%;
+    height: 30px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 100px;
+    margin-top: 220px;
+    
+    
+}
+.marketing{
+    background-color: rgb(255, 255, 255);
+    margin-top: 10px;
+}
+.span{
+    font-size: 13px;
+}
+
+
+.min-fas{
+    width: 20%;
+    height: 30px;
+    background-color: rgb(255, 255, 255);
+    float: left;
+    
+}
+
+
+.min-ins2{
+    width: 20%;
+    height: 30px;
+    background-color: rgb(255, 255, 255);
+    float: left;
+    margin-left: 2%;
+    
+}
+.min-twe3{
+    width: 15%;
+    height: 30px;
+    background-color: rgb(255, 255, 255);
+    float: left;
+    margin-left: 2%;
+    
+}
+
+
+.fa-twitter{
+    color: rgb(43, 43, 243);
+}
+.fa-linkedin-in{
+   color: rgb(43, 43, 243);
+}
+.fa-facebook-square{
+    color: rgb(43, 43, 243);
+}
+    
+.marketing{
+    text-align: center;
+    font-size: 12px;
+}
+
+.mar{
+    margin-left:-4px;
+}
+.mark-titel{
+    color: rgb(16, 31, 44);
+}
+.new-itm:hover  .mark-titel{
+    color: rgb(56, 56, 207);
+}
+.redmor{
+    color: rgb(16, 31, 44);
+}
+.new-itm:hover  .redmor{
+    color: rgb(56, 56, 207);
+}
+
+
+/* ........................................................................... */
+
+.parent10{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(255, 255, 255);
+}
+.last-container{
+     width: 100%;
+   margin: auto; 
+   
+  background-color: rgb(254, 254, 255);
+}
+.last-parent{
+    width:  100%;
+    height: 400px;
+background-color: rgb(199, 209, 214);
+
+}
+.last-pic{
+    width: 250px;
+    height: 200px;
+    background-color: aqua;
+    margin-left: 600px;
+margin-top: 20px;
+background-image: url(../imges/IMG-20250705-WA0120.jpg);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    
+
+    
+}
+.last-icon{
+    width: 400px;
+    height: 70px;
+   background-color: rgb(199, 209, 214);
+    margin-top: 250px;
+    margin-left: 600px;
+    position: absolute;
+}
+.last-titel{
+    margin-top: 300px;
+    position: absolute;
+    margin-left: 643px;
+    font-size: 10px;
+    color: rgb(41, 40, 40);
+
+}
+.licon{
+    font-size:20px;
+    color: rgb(255, 255, 255);
+    width:40px;
+    height:40px;
+    border-radius:20px;
+    background-color: rgb(157, 162, 240);
+    text-align: center;
+    padding: 10px;
+    
+
+}
+
+
+
+.licon:hover {
+   background-color: rgb(25, 38, 230);
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+ 
+         
+       
+
+
+
+ 
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+       
+
+
+
+
+
+
+
+
+        
